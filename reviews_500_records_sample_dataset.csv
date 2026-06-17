@@ -1,0 +1,501 @@
+review_text,sentiment
+"Amazing product, highly recommended. Review #1",Positive
+Works perfectly and exceeded expectations. Review #2,Positive
+Great quality and fast delivery. Review #3,Positive
+Not worth the price. Review #4,Negative
+Very disappointed with the results. Review #5,Negative
+"Average product, nothing special. Review #6",Neutral
+Excellent customer service. Review #7,Positive
+Packaging could be better. Review #8,Neutral
+The product stopped working after a week. Review #9,Negative
+Good value for money. Review #10,Positive
+"Amazing product, highly recommended. Review #11",Positive
+Works perfectly and exceeded expectations. Review #12,Positive
+Great quality and fast delivery. Review #13,Positive
+Not worth the price. Review #14,Negative
+Very disappointed with the results. Review #15,Negative
+"Average product, nothing special. Review #16",Neutral
+Excellent customer service. Review #17,Positive
+Packaging could be better. Review #18,Neutral
+The product stopped working after a week. Review #19,Negative
+Good value for money. Review #20,Positive
+"Amazing product, highly recommended. Review #21",Positive
+Works perfectly and exceeded expectations. Review #22,Positive
+Great quality and fast delivery. Review #23,Positive
+Not worth the price. Review #24,Negative
+Very disappointed with the results. Review #25,Negative
+"Average product, nothing special. Review #26",Neutral
+Excellent customer service. Review #27,Positive
+Packaging could be better. Review #28,Neutral
+The product stopped working after a week. Review #29,Negative
+Good value for money. Review #30,Positive
+"Amazing product, highly recommended. Review #31",Positive
+Works perfectly and exceeded expectations. Review #32,Positive
+Great quality and fast delivery. Review #33,Positive
+Not worth the price. Review #34,Negative
+Very disappointed with the results. Review #35,Negative
+"Average product, nothing special. Review #36",Neutral
+Excellent customer service. Review #37,Positive
+Packaging could be better. Review #38,Neutral
+The product stopped working after a week. Review #39,Negative
+Good value for money. Review #40,Positive
+"Amazing product, highly recommended. Review #41",Positive
+Works perfectly and exceeded expectations. Review #42,Positive
+Great quality and fast delivery. Review #43,Positive
+Not worth the price. Review #44,Negative
+Very disappointed with the results. Review #45,Negative
+"Average product, nothing special. Review #46",Neutral
+Excellent customer service. Review #47,Positive
+Packaging could be better. Review #48,Neutral
+The product stopped working after a week. Review #49,Negative
+Good value for money. Review #50,Positive
+"Amazing product, highly recommended. Review #51",Positive
+Works perfectly and exceeded expectations. Review #52,Positive
+Great quality and fast delivery. Review #53,Positive
+Not worth the price. Review #54,Negative
+Very disappointed with the results. Review #55,Negative
+"Average product, nothing special. Review #56",Neutral
+Excellent customer service. Review #57,Positive
+Packaging could be better. Review #58,Neutral
+The product stopped working after a week. Review #59,Negative
+Good value for money. Review #60,Positive
+"Amazing product, highly recommended. Review #61",Positive
+Works perfectly and exceeded expectations. Review #62,Positive
+Great quality and fast delivery. Review #63,Positive
+Not worth the price. Review #64,Negative
+Very disappointed with the results. Review #65,Negative
+"Average product, nothing special. Review #66",Neutral
+Excellent customer service. Review #67,Positive
+Packaging could be better. Review #68,Neutral
+The product stopped working after a week. Review #69,Negative
+Good value for money. Review #70,Positive
+"Amazing product, highly recommended. Review #71",Positive
+Works perfectly and exceeded expectations. Review #72,Positive
+Great quality and fast delivery. Review #73,Positive
+Not worth the price. Review #74,Negative
+Very disappointed with the results. Review #75,Negative
+"Average product, nothing special. Review #76",Neutral
+Excellent customer service. Review #77,Positive
+Packaging could be better. Review #78,Neutral
+The product stopped working after a week. Review #79,Negative
+Good value for money. Review #80,Positive
+"Amazing product, highly recommended. Review #81",Positive
+Works perfectly and exceeded expectations. Review #82,Positive
+Great quality and fast delivery. Review #83,Positive
+Not worth the price. Review #84,Negative
+Very disappointed with the results. Review #85,Negative
+"Average product, nothing special. Review #86",Neutral
+Excellent customer service. Review #87,Positive
+Packaging could be better. Review #88,Neutral
+The product stopped working after a week. Review #89,Negative
+Good value for money. Review #90,Positive
+"Amazing product, highly recommended. Review #91",Positive
+Works perfectly and exceeded expectations. Review #92,Positive
+Great quality and fast delivery. Review #93,Positive
+Not worth the price. Review #94,Negative
+Very disappointed with the results. Review #95,Negative
+"Average product, nothing special. Review #96",Neutral
+Excellent customer service. Review #97,Positive
+Packaging could be better. Review #98,Neutral
+The product stopped working after a week. Review #99,Negative
+Good value for money. Review #100,Positive
+"Amazing product, highly recommended. Review #101",Positive
+Works perfectly and exceeded expectations. Review #102,Positive
+Great quality and fast delivery. Review #103,Positive
+Not worth the price. Review #104,Negative
+Very disappointed with the results. Review #105,Negative
+"Average product, nothing special. Review #106",Neutral
+Excellent customer service. Review #107,Positive
+Packaging could be better. Review #108,Neutral
+The product stopped working after a week. Review #109,Negative
+Good value for money. Review #110,Positive
+"Amazing product, highly recommended. Review #111",Positive
+Works perfectly and exceeded expectations. Review #112,Positive
+Great quality and fast delivery. Review #113,Positive
+Not worth the price. Review #114,Negative
+Very disappointed with the results. Review #115,Negative
+"Average product, nothing special. Review #116",Neutral
+Excellent customer service. Review #117,Positive
+Packaging could be better. Review #118,Neutral
+The product stopped working after a week. Review #119,Negative
+Good value for money. Review #120,Positive
+"Amazing product, highly recommended. Review #121",Positive
+Works perfectly and exceeded expectations. Review #122,Positive
+Great quality and fast delivery. Review #123,Positive
+Not worth the price. Review #124,Negative
+Very disappointed with the results. Review #125,Negative
+"Average product, nothing special. Review #126",Neutral
+Excellent customer service. Review #127,Positive
+Packaging could be better. Review #128,Neutral
+The product stopped working after a week. Review #129,Negative
+Good value for money. Review #130,Positive
+"Amazing product, highly recommended. Review #131",Positive
+Works perfectly and exceeded expectations. Review #132,Positive
+Great quality and fast delivery. Review #133,Positive
+Not worth the price. Review #134,Negative
+Very disappointed with the results. Review #135,Negative
+"Average product, nothing special. Review #136",Neutral
+Excellent customer service. Review #137,Positive
+Packaging could be better. Review #138,Neutral
+The product stopped working after a week. Review #139,Negative
+Good value for money. Review #140,Positive
+"Amazing product, highly recommended. Review #141",Positive
+Works perfectly and exceeded expectations. Review #142,Positive
+Great quality and fast delivery. Review #143,Positive
+Not worth the price. Review #144,Negative
+Very disappointed with the results. Review #145,Negative
+"Average product, nothing special. Review #146",Neutral
+Excellent customer service. Review #147,Positive
+Packaging could be better. Review #148,Neutral
+The product stopped working after a week. Review #149,Negative
+Good value for money. Review #150,Positive
+"Amazing product, highly recommended. Review #151",Positive
+Works perfectly and exceeded expectations. Review #152,Positive
+Great quality and fast delivery. Review #153,Positive
+Not worth the price. Review #154,Negative
+Very disappointed with the results. Review #155,Negative
+"Average product, nothing special. Review #156",Neutral
+Excellent customer service. Review #157,Positive
+Packaging could be better. Review #158,Neutral
+The product stopped working after a week. Review #159,Negative
+Good value for money. Review #160,Positive
+"Amazing product, highly recommended. Review #161",Positive
+Works perfectly and exceeded expectations. Review #162,Positive
+Great quality and fast delivery. Review #163,Positive
+Not worth the price. Review #164,Negative
+Very disappointed with the results. Review #165,Negative
+"Average product, nothing special. Review #166",Neutral
+Excellent customer service. Review #167,Positive
+Packaging could be better. Review #168,Neutral
+The product stopped working after a week. Review #169,Negative
+Good value for money. Review #170,Positive
+"Amazing product, highly recommended. Review #171",Positive
+Works perfectly and exceeded expectations. Review #172,Positive
+Great quality and fast delivery. Review #173,Positive
+Not worth the price. Review #174,Negative
+Very disappointed with the results. Review #175,Negative
+"Average product, nothing special. Review #176",Neutral
+Excellent customer service. Review #177,Positive
+Packaging could be better. Review #178,Neutral
+The product stopped working after a week. Review #179,Negative
+Good value for money. Review #180,Positive
+"Amazing product, highly recommended. Review #181",Positive
+Works perfectly and exceeded expectations. Review #182,Positive
+Great quality and fast delivery. Review #183,Positive
+Not worth the price. Review #184,Negative
+Very disappointed with the results. Review #185,Negative
+"Average product, nothing special. Review #186",Neutral
+Excellent customer service. Review #187,Positive
+Packaging could be better. Review #188,Neutral
+The product stopped working after a week. Review #189,Negative
+Good value for money. Review #190,Positive
+"Amazing product, highly recommended. Review #191",Positive
+Works perfectly and exceeded expectations. Review #192,Positive
+Great quality and fast delivery. Review #193,Positive
+Not worth the price. Review #194,Negative
+Very disappointed with the results. Review #195,Negative
+"Average product, nothing special. Review #196",Neutral
+Excellent customer service. Review #197,Positive
+Packaging could be better. Review #198,Neutral
+The product stopped working after a week. Review #199,Negative
+Good value for money. Review #200,Positive
+"Amazing product, highly recommended. Review #201",Positive
+Works perfectly and exceeded expectations. Review #202,Positive
+Great quality and fast delivery. Review #203,Positive
+Not worth the price. Review #204,Negative
+Very disappointed with the results. Review #205,Negative
+"Average product, nothing special. Review #206",Neutral
+Excellent customer service. Review #207,Positive
+Packaging could be better. Review #208,Neutral
+The product stopped working after a week. Review #209,Negative
+Good value for money. Review #210,Positive
+"Amazing product, highly recommended. Review #211",Positive
+Works perfectly and exceeded expectations. Review #212,Positive
+Great quality and fast delivery. Review #213,Positive
+Not worth the price. Review #214,Negative
+Very disappointed with the results. Review #215,Negative
+"Average product, nothing special. Review #216",Neutral
+Excellent customer service. Review #217,Positive
+Packaging could be better. Review #218,Neutral
+The product stopped working after a week. Review #219,Negative
+Good value for money. Review #220,Positive
+"Amazing product, highly recommended. Review #221",Positive
+Works perfectly and exceeded expectations. Review #222,Positive
+Great quality and fast delivery. Review #223,Positive
+Not worth the price. Review #224,Negative
+Very disappointed with the results. Review #225,Negative
+"Average product, nothing special. Review #226",Neutral
+Excellent customer service. Review #227,Positive
+Packaging could be better. Review #228,Neutral
+The product stopped working after a week. Review #229,Negative
+Good value for money. Review #230,Positive
+"Amazing product, highly recommended. Review #231",Positive
+Works perfectly and exceeded expectations. Review #232,Positive
+Great quality and fast delivery. Review #233,Positive
+Not worth the price. Review #234,Negative
+Very disappointed with the results. Review #235,Negative
+"Average product, nothing special. Review #236",Neutral
+Excellent customer service. Review #237,Positive
+Packaging could be better. Review #238,Neutral
+The product stopped working after a week. Review #239,Negative
+Good value for money. Review #240,Positive
+"Amazing product, highly recommended. Review #241",Positive
+Works perfectly and exceeded expectations. Review #242,Positive
+Great quality and fast delivery. Review #243,Positive
+Not worth the price. Review #244,Negative
+Very disappointed with the results. Review #245,Negative
+"Average product, nothing special. Review #246",Neutral
+Excellent customer service. Review #247,Positive
+Packaging could be better. Review #248,Neutral
+The product stopped working after a week. Review #249,Negative
+Good value for money. Review #250,Positive
+"Amazing product, highly recommended. Review #251",Positive
+Works perfectly and exceeded expectations. Review #252,Positive
+Great quality and fast delivery. Review #253,Positive
+Not worth the price. Review #254,Negative
+Very disappointed with the results. Review #255,Negative
+"Average product, nothing special. Review #256",Neutral
+Excellent customer service. Review #257,Positive
+Packaging could be better. Review #258,Neutral
+The product stopped working after a week. Review #259,Negative
+Good value for money. Review #260,Positive
+"Amazing product, highly recommended. Review #261",Positive
+Works perfectly and exceeded expectations. Review #262,Positive
+Great quality and fast delivery. Review #263,Positive
+Not worth the price. Review #264,Negative
+Very disappointed with the results. Review #265,Negative
+"Average product, nothing special. Review #266",Neutral
+Excellent customer service. Review #267,Positive
+Packaging could be better. Review #268,Neutral
+The product stopped working after a week. Review #269,Negative
+Good value for money. Review #270,Positive
+"Amazing product, highly recommended. Review #271",Positive
+Works perfectly and exceeded expectations. Review #272,Positive
+Great quality and fast delivery. Review #273,Positive
+Not worth the price. Review #274,Negative
+Very disappointed with the results. Review #275,Negative
+"Average product, nothing special. Review #276",Neutral
+Excellent customer service. Review #277,Positive
+Packaging could be better. Review #278,Neutral
+The product stopped working after a week. Review #279,Negative
+Good value for money. Review #280,Positive
+"Amazing product, highly recommended. Review #281",Positive
+Works perfectly and exceeded expectations. Review #282,Positive
+Great quality and fast delivery. Review #283,Positive
+Not worth the price. Review #284,Negative
+Very disappointed with the results. Review #285,Negative
+"Average product, nothing special. Review #286",Neutral
+Excellent customer service. Review #287,Positive
+Packaging could be better. Review #288,Neutral
+The product stopped working after a week. Review #289,Negative
+Good value for money. Review #290,Positive
+"Amazing product, highly recommended. Review #291",Positive
+Works perfectly and exceeded expectations. Review #292,Positive
+Great quality and fast delivery. Review #293,Positive
+Not worth the price. Review #294,Negative
+Very disappointed with the results. Review #295,Negative
+"Average product, nothing special. Review #296",Neutral
+Excellent customer service. Review #297,Positive
+Packaging could be better. Review #298,Neutral
+The product stopped working after a week. Review #299,Negative
+Good value for money. Review #300,Positive
+"Amazing product, highly recommended. Review #301",Positive
+Works perfectly and exceeded expectations. Review #302,Positive
+Great quality and fast delivery. Review #303,Positive
+Not worth the price. Review #304,Negative
+Very disappointed with the results. Review #305,Negative
+"Average product, nothing special. Review #306",Neutral
+Excellent customer service. Review #307,Positive
+Packaging could be better. Review #308,Neutral
+The product stopped working after a week. Review #309,Negative
+Good value for money. Review #310,Positive
+"Amazing product, highly recommended. Review #311",Positive
+Works perfectly and exceeded expectations. Review #312,Positive
+Great quality and fast delivery. Review #313,Positive
+Not worth the price. Review #314,Negative
+Very disappointed with the results. Review #315,Negative
+"Average product, nothing special. Review #316",Neutral
+Excellent customer service. Review #317,Positive
+Packaging could be better. Review #318,Neutral
+The product stopped working after a week. Review #319,Negative
+Good value for money. Review #320,Positive
+"Amazing product, highly recommended. Review #321",Positive
+Works perfectly and exceeded expectations. Review #322,Positive
+Great quality and fast delivery. Review #323,Positive
+Not worth the price. Review #324,Negative
+Very disappointed with the results. Review #325,Negative
+"Average product, nothing special. Review #326",Neutral
+Excellent customer service. Review #327,Positive
+Packaging could be better. Review #328,Neutral
+The product stopped working after a week. Review #329,Negative
+Good value for money. Review #330,Positive
+"Amazing product, highly recommended. Review #331",Positive
+Works perfectly and exceeded expectations. Review #332,Positive
+Great quality and fast delivery. Review #333,Positive
+Not worth the price. Review #334,Negative
+Very disappointed with the results. Review #335,Negative
+"Average product, nothing special. Review #336",Neutral
+Excellent customer service. Review #337,Positive
+Packaging could be better. Review #338,Neutral
+The product stopped working after a week. Review #339,Negative
+Good value for money. Review #340,Positive
+"Amazing product, highly recommended. Review #341",Positive
+Works perfectly and exceeded expectations. Review #342,Positive
+Great quality and fast delivery. Review #343,Positive
+Not worth the price. Review #344,Negative
+Very disappointed with the results. Review #345,Negative
+"Average product, nothing special. Review #346",Neutral
+Excellent customer service. Review #347,Positive
+Packaging could be better. Review #348,Neutral
+The product stopped working after a week. Review #349,Negative
+Good value for money. Review #350,Positive
+"Amazing product, highly recommended. Review #351",Positive
+Works perfectly and exceeded expectations. Review #352,Positive
+Great quality and fast delivery. Review #353,Positive
+Not worth the price. Review #354,Negative
+Very disappointed with the results. Review #355,Negative
+"Average product, nothing special. Review #356",Neutral
+Excellent customer service. Review #357,Positive
+Packaging could be better. Review #358,Neutral
+The product stopped working after a week. Review #359,Negative
+Good value for money. Review #360,Positive
+"Amazing product, highly recommended. Review #361",Positive
+Works perfectly and exceeded expectations. Review #362,Positive
+Great quality and fast delivery. Review #363,Positive
+Not worth the price. Review #364,Negative
+Very disappointed with the results. Review #365,Negative
+"Average product, nothing special. Review #366",Neutral
+Excellent customer service. Review #367,Positive
+Packaging could be better. Review #368,Neutral
+The product stopped working after a week. Review #369,Negative
+Good value for money. Review #370,Positive
+"Amazing product, highly recommended. Review #371",Positive
+Works perfectly and exceeded expectations. Review #372,Positive
+Great quality and fast delivery. Review #373,Positive
+Not worth the price. Review #374,Negative
+Very disappointed with the results. Review #375,Negative
+"Average product, nothing special. Review #376",Neutral
+Excellent customer service. Review #377,Positive
+Packaging could be better. Review #378,Neutral
+The product stopped working after a week. Review #379,Negative
+Good value for money. Review #380,Positive
+"Amazing product, highly recommended. Review #381",Positive
+Works perfectly and exceeded expectations. Review #382,Positive
+Great quality and fast delivery. Review #383,Positive
+Not worth the price. Review #384,Negative
+Very disappointed with the results. Review #385,Negative
+"Average product, nothing special. Review #386",Neutral
+Excellent customer service. Review #387,Positive
+Packaging could be better. Review #388,Neutral
+The product stopped working after a week. Review #389,Negative
+Good value for money. Review #390,Positive
+"Amazing product, highly recommended. Review #391",Positive
+Works perfectly and exceeded expectations. Review #392,Positive
+Great quality and fast delivery. Review #393,Positive
+Not worth the price. Review #394,Negative
+Very disappointed with the results. Review #395,Negative
+"Average product, nothing special. Review #396",Neutral
+Excellent customer service. Review #397,Positive
+Packaging could be better. Review #398,Neutral
+The product stopped working after a week. Review #399,Negative
+Good value for money. Review #400,Positive
+"Amazing product, highly recommended. Review #401",Positive
+Works perfectly and exceeded expectations. Review #402,Positive
+Great quality and fast delivery. Review #403,Positive
+Not worth the price. Review #404,Negative
+Very disappointed with the results. Review #405,Negative
+"Average product, nothing special. Review #406",Neutral
+Excellent customer service. Review #407,Positive
+Packaging could be better. Review #408,Neutral
+The product stopped working after a week. Review #409,Negative
+Good value for money. Review #410,Positive
+"Amazing product, highly recommended. Review #411",Positive
+Works perfectly and exceeded expectations. Review #412,Positive
+Great quality and fast delivery. Review #413,Positive
+Not worth the price. Review #414,Negative
+Very disappointed with the results. Review #415,Negative
+"Average product, nothing special. Review #416",Neutral
+Excellent customer service. Review #417,Positive
+Packaging could be better. Review #418,Neutral
+The product stopped working after a week. Review #419,Negative
+Good value for money. Review #420,Positive
+"Amazing product, highly recommended. Review #421",Positive
+Works perfectly and exceeded expectations. Review #422,Positive
+Great quality and fast delivery. Review #423,Positive
+Not worth the price. Review #424,Negative
+Very disappointed with the results. Review #425,Negative
+"Average product, nothing special. Review #426",Neutral
+Excellent customer service. Review #427,Positive
+Packaging could be better. Review #428,Neutral
+The product stopped working after a week. Review #429,Negative
+Good value for money. Review #430,Positive
+"Amazing product, highly recommended. Review #431",Positive
+Works perfectly and exceeded expectations. Review #432,Positive
+Great quality and fast delivery. Review #433,Positive
+Not worth the price. Review #434,Negative
+Very disappointed with the results. Review #435,Negative
+"Average product, nothing special. Review #436",Neutral
+Excellent customer service. Review #437,Positive
+Packaging could be better. Review #438,Neutral
+The product stopped working after a week. Review #439,Negative
+Good value for money. Review #440,Positive
+"Amazing product, highly recommended. Review #441",Positive
+Works perfectly and exceeded expectations. Review #442,Positive
+Great quality and fast delivery. Review #443,Positive
+Not worth the price. Review #444,Negative
+Very disappointed with the results. Review #445,Negative
+"Average product, nothing special. Review #446",Neutral
+Excellent customer service. Review #447,Positive
+Packaging could be better. Review #448,Neutral
+The product stopped working after a week. Review #449,Negative
+Good value for money. Review #450,Positive
+"Amazing product, highly recommended. Review #451",Positive
+Works perfectly and exceeded expectations. Review #452,Positive
+Great quality and fast delivery. Review #453,Positive
+Not worth the price. Review #454,Negative
+Very disappointed with the results. Review #455,Negative
+"Average product, nothing special. Review #456",Neutral
+Excellent customer service. Review #457,Positive
+Packaging could be better. Review #458,Neutral
+The product stopped working after a week. Review #459,Negative
+Good value for money. Review #460,Positive
+"Amazing product, highly recommended. Review #461",Positive
+Works perfectly and exceeded expectations. Review #462,Positive
+Great quality and fast delivery. Review #463,Positive
+Not worth the price. Review #464,Negative
+Very disappointed with the results. Review #465,Negative
+"Average product, nothing special. Review #466",Neutral
+Excellent customer service. Review #467,Positive
+Packaging could be better. Review #468,Neutral
+The product stopped working after a week. Review #469,Negative
+Good value for money. Review #470,Positive
+"Amazing product, highly recommended. Review #471",Positive
+Works perfectly and exceeded expectations. Review #472,Positive
+Great quality and fast delivery. Review #473,Positive
+Not worth the price. Review #474,Negative
+Very disappointed with the results. Review #475,Negative
+"Average product, nothing special. Review #476",Neutral
+Excellent customer service. Review #477,Positive
+Packaging could be better. Review #478,Neutral
+The product stopped working after a week. Review #479,Negative
+Good value for money. Review #480,Positive
+"Amazing product, highly recommended. Review #481",Positive
+Works perfectly and exceeded expectations. Review #482,Positive
+Great quality and fast delivery. Review #483,Positive
+Not worth the price. Review #484,Negative
+Very disappointed with the results. Review #485,Negative
+"Average product, nothing special. Review #486",Neutral
+Excellent customer service. Review #487,Positive
+Packaging could be better. Review #488,Neutral
+The product stopped working after a week. Review #489,Negative
+Good value for money. Review #490,Positive
+"Amazing product, highly recommended. Review #491",Positive
+Works perfectly and exceeded expectations. Review #492,Positive
+Great quality and fast delivery. Review #493,Positive
+Not worth the price. Review #494,Negative
+Very disappointed with the results. Review #495,Negative
+"Average product, nothing special. Review #496",Neutral
+Excellent customer service. Review #497,Positive
+Packaging could be better. Review #498,Neutral
+The product stopped working after a week. Review #499,Negative
+Good value for money. Review #500,Positive
